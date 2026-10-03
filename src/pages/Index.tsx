@@ -167,7 +167,7 @@ const Index = () => {
               <Card className="bg-background/5 border-none text-primary-foreground backdrop-blur-sm flex flex-col">
                 <CardHeader>
                   <CardTitle className="font-serif text-xl text-[#D6A85C]">
-                    Functional Medicine Optimization Program
+                    Functional Medicine Health Coaching
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="flex-grow">

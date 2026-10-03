@@ -12,7 +12,7 @@ const FunctionalMedicine = () => {
         <div className="container mx-auto px-4 max-w-4xl">
           <div className="mb-12 text-center">
             <h1 className="font-serif text-4xl md:text-5xl font-bold text-primary mb-6">
-              Functional Medicine Health Optimization
+              Functional Medicine Health Coaching
             </h1>
             <p className="text-xl text-foreground/80 font-medium">
               1:1 Coaching Program
