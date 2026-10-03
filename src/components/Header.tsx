@@ -86,7 +86,7 @@ export const Header = () => {
                         href="/what-is-functional-medicine"
                         className="w-full cursor-pointer"
                       >
-                        What Is Functional Medicine?
+                        What Is Functional Medicine Health Coaching?
                       </a>
                     </DropdownMenuItem>
                   </DropdownMenuContent>
@@ -174,7 +174,7 @@ export const Header = () => {
                     className="block text-sm font-medium transition-colors hover:text-primary pl-4 text-muted-foreground"
                     onClick={() => setIsMenuOpen(false)}
                   >
-                    What Is Functional Medicine?
+                    What Is Functional Medicine Health Coaching?
                   </a>
                 </div>
               );

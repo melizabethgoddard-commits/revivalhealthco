@@ -36,7 +36,7 @@ const WhatIsFunctionalMedicine = () => {
               transition={{ duration: 0.8 }}
             >
               <h1 className="font-serif text-4xl md:text-5xl font-bold text-primary mb-6">
-                What Is Functional Medicine?
+                What Is Functional Medicine Health Coaching?
               </h1>
               <h2 className="text-2xl md:text-3xl text-accent font-serif mb-8">
                 A Root-Cause Approach to Better Health
@@ -52,7 +52,8 @@ const WhatIsFunctionalMedicine = () => {
                   without ever getting clear answers.
                 </p>
                 <p className="font-bold text-primary">
-                  Functional medicine takes a different approach.
+                  Functional medicine health coaching takes a different
+                  approach.
                 </p>
                 <div className="bg-white/50 p-6 md:p-8 rounded-xl border border-border/50 inline-block w-full max-w-2xl mx-auto mt-4 shadow-sm">
                   <p className="mb-4">Instead of asking:</p>
@@ -80,7 +81,7 @@ const WhatIsFunctionalMedicine = () => {
             >
               <div className="text-center mb-16">
                 <h2 className="font-serif text-3xl md:text-4xl font-bold text-primary mb-6">
-                  Could Functional Medicine Help You?
+                  Could Functional Medicine Health Coaching Help You?
                 </h2>
                 <p className="text-lg text-foreground/80 max-w-3xl mx-auto">
                   At Revival Health Collective, we've helped patients address a
@@ -139,7 +140,8 @@ const WhatIsFunctionalMedicine = () => {
                 <p className="text-lg text-foreground/80 italic">
                   If you're struggling with symptoms that haven't been fully
                   explained—or simply want a proactive approach to optimizing
-                  your health—functional medicine may be the missing piece.
+                  your health—functional medicine health coaching may be the
+                  missing piece.
                 </p>
               </div>
             </motion.div>
@@ -156,7 +158,7 @@ const WhatIsFunctionalMedicine = () => {
               transition={{ duration: 0.8 }}
             >
               <h2 className="font-serif text-3xl md:text-4xl font-bold mb-8 text-center text-[#D6A85C]">
-                Why Functional Medicine Is Different
+                Why Functional Medicine Health Coaching Is Different
               </h2>
 
               <div className="space-y-6 text-lg md:text-xl text-primary-foreground/90 leading-relaxed max-w-3xl mx-auto">
@@ -185,8 +187,8 @@ const WhatIsFunctionalMedicine = () => {
                 </p>
                 <p className="text-center">
                   Rather than focusing on symptoms alone, functional medicine
-                  works to identify and address the underlying factors
-                  contributing to your health concerns.
+                  health coaching works to identify and address the underlying
+                  factors contributing to your health concerns.
                 </p>
               </div>
             </motion.div>

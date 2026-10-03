@@ -175,9 +175,9 @@ const Index = () => {
                     Find the root cause. Feel like yourself again.
                   </p>
                   <p className="text-primary-foreground/80 mb-6">
-                    Comprehensive one-on-one functional medicine care that helps
-                    uncover what's driving your symptoms and creates a
-                    personalized plan to restore balance and vitality.
+                    Comprehensive one-on-one functional medicine health coaching
+                    that helps uncover what's driving your symptoms and creates
+                    a personalized plan to restore balance and vitality.
                   </p>
                 </CardContent>
                 <div className="p-6 pt-0 mt-auto">
@@ -320,12 +320,12 @@ const Index = () => {
                 className="border-b border-border/50 py-2"
               >
                 <AccordionTrigger className="text-left font-serif text-lg text-primary hover:text-accent transition-colors">
-                  What is functional medicine?
+                  What is functional medicine health coaching?
                 </AccordionTrigger>
                 <AccordionContent className="text-foreground/80 text-base leading-relaxed">
-                  Functional medicine is a systems biology-based approach that
-                  focuses on identifying and addressing the root cause of
-                  disease. Rather than just suppressing symptoms with
+                  Functional medicine health coaching is a systems biology-based
+                  approach that focuses on identifying and addressing the root
+                  cause of disease. Rather than just suppressing symptoms with
                   medication, we look at your genetics, environment, and
                   lifestyle to understand why the symptoms are happening in the
                   first place, allowing your body to truly heal.
@@ -347,9 +347,10 @@ const Index = () => {
                   some testing and services but not all. This program in general
                   is considered above the standard of care and therefore
                   elective as far as the insurance industry is concerned. We do
-                  everything we can to make sure Functional Medicine is
-                  affordable, and available to everyone! All of our patients are
-                  working class, normal people who want to get healthy.
+                  everything we can to make sure Functional Medicine Health
+                  Coaching is affordable, and available to everyone! All of our
+                  patients are working class, normal people who want to get
+                  healthy.
                 </AccordionContent>
               </AccordionItem>
 
@@ -434,11 +435,10 @@ const Index = () => {
               protect your future health.
             </p>
             <p className="text-xl text-foreground/80 mb-10 leading-relaxed">
-              Through evidence-based functional medicine, personalized coaching,
-              and practical strategies, we'll help you uncover what's been
-              holding you back and create a plan that moves you forward. Your
-              body was designed to heal. Sometimes it just needs the right
-              support.
+              Through evidence-based functional medicine health coaching and
+              practical strategies, we'll help you uncover what's been holding
+              you back and create a plan that moves you forward. Your body was
+              designed to heal. Sometimes it just needs the right support.
             </p>
             <a
               href="https://calendly.com/bethrevivalhealthco/20-minute-1-1"
