@@ -28,7 +28,7 @@ const Index = () => {
           >
             <img
               src="https://vibe.filesafe.space/1781400296142807490/attachments/a7a34562-43f0-490c-8100-7d652fd01077.png"
-              alt="Personalized Health. Lasting Vitality. Functional medicine and coaching that uncovers the root cause, restores your energy, and empowers you to thrive for years to come."
+              alt="Personalized Health. Lasting Vitality. Functional medicine coaching that uncovers the root cause, restores your energy, and empowers you to thrive for years to come."
               className="w-full h-auto object-contain"
             />
             {/* Visible button positioned below the image */}
