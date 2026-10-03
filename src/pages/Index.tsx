@@ -11,6 +11,7 @@ import {
 import { Heart, Activity } from "lucide-react";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
+import { HERO_LINE1_PATCH } from "@/lib/heroPatch";
 
 const Index = () => {
   return (
@@ -29,8 +30,37 @@ const Index = () => {
             <img
               src="https://vibe.filesafe.space/1781400296142807490/attachments/a7a34562-43f0-490c-8100-7d652fd01077.png"
               alt="Personalized Health. Lasting Vitality. Functional medicine health coaching that uncovers the root cause, restores your energy, and empowers you to thrive for years to come."
-              className="w-full h-auto object-contain"
+              className="w-full h-auto object-contain block"
             />
+            {/* Seamless vector overlay replacing Line 1 text with 'Functional medicine health coaching' */}
+            <svg
+              viewBox="0 0 1023 1537"
+              className="absolute inset-0 w-full h-full pointer-events-none"
+              preserveAspectRatio="xMidYMid meet"
+              aria-hidden="true"
+            >
+              <image
+                href={HERO_LINE1_PATCH}
+                x="134"
+                y="663"
+                width="350"
+                height="26"
+                preserveAspectRatio="none"
+              />
+              <text
+                x="142"
+                y="683.5"
+                fill="#2E342F"
+                style={{
+                  fontFamily: '"Lato", sans-serif',
+                  fontSize: "20.5px",
+                  fontWeight: 400,
+                  letterSpacing: "-0.1px",
+                }}
+              >
+                Functional medicine health coaching
+              </text>
+            </svg>
             {/* Visible button positioned below the image */}
             <div className="flex justify-center pb-8 pt-4 bg-[#F4EFE6]">
               <a
