@@ -60,7 +60,7 @@ const About = () => {
             </div>
             <div className="space-y-8 text-lg text-foreground/80 leading-relaxed">
               <p>
-                That's why I use a functional medicine health coaching approach
+                That's why I use a functional medicine coaching approach
                 that looks beyond symptoms to uncover the root causes of
                 illness.
               </p>
@@ -114,14 +114,14 @@ const About = () => {
                 chronic illness develops and what we can do to prevent it.
               </p>
               <p>
-                That curiosity led me to functional medicine health coaching,
+                That curiosity led me to functional medicine coaching,
                 where I found an evidence-based framework that aligned with what
                 I had always believed: every person's health story is unique,
                 and lasting healing requires looking at the whole picture.
               </p>
               <p>
                 Today, I combine my clinical experience, advanced education, and
-                functional medicine health coaching training to help patients
+                functional medicine coaching training to help patients
                 uncover the underlying factors affecting their health and create
                 sustainable strategies for long-term wellness.
               </p>

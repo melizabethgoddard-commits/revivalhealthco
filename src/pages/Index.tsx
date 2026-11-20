@@ -26,8 +26,8 @@ const Index = () => {
             className="relative w-full max-w-[1200px]"
           >
             <img
-              src="https://vibe.filesafe.space/1781400296142807490/attachments/a7a34562-43f0-490c-8100-7d652fd01077.png"
-              alt="Personalized Health. Lasting Vitality. Functional medicine health coaching that uncovers the root cause, restores your energy, and empowers you to thrive for years to come."
+              src="/hero-functional-medicine-coaching.png"
+              alt="Personalized Health. Lasting Vitality. Functional medicine coaching that uncovers the root cause, restores your energy, and empowers you to thrive for years to come."
               className="w-full h-auto object-contain block"
             />
             {/* Visible button positioned below the image */}
@@ -166,7 +166,7 @@ const Index = () => {
               <Card className="bg-background/5 border-none text-primary-foreground backdrop-blur-sm flex flex-col">
                 <CardHeader>
                   <CardTitle className="font-serif text-xl text-[#D6A85C]">
-                    Functional Medicine Health Coaching
+                    Functional medicine coaching
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="flex-grow">
@@ -174,7 +174,7 @@ const Index = () => {
                     Find the root cause. Feel like yourself again.
                   </p>
                   <p className="text-primary-foreground/80 mb-6">
-                    Comprehensive one-on-one functional medicine health coaching
+                    Comprehensive one-on-one functional medicine coaching
                     that helps uncover what's driving your symptoms and creates
                     a personalized plan to restore balance and vitality.
                   </p>
@@ -319,10 +319,10 @@ const Index = () => {
                 className="border-b border-border/50 py-2"
               >
                 <AccordionTrigger className="text-left font-serif text-lg text-primary hover:text-accent transition-colors">
-                  What is functional medicine health coaching?
+                  What is functional medicine coaching?
                 </AccordionTrigger>
                 <AccordionContent className="text-foreground/80 text-base leading-relaxed">
-                  Functional medicine health coaching is a systems biology-based
+                  Functional medicine coaching is a systems biology-based
                   approach that focuses on identifying and addressing the root
                   cause of disease. Rather than just suppressing symptoms with
                   medication, we look at your genetics, environment, and
@@ -346,8 +346,8 @@ const Index = () => {
                   some testing and services but not all. This program in general
                   is considered above the standard of care and therefore
                   elective as far as the insurance industry is concerned. We do
-                  everything we can to make sure Functional Medicine Health
-                  Coaching is affordable, and available to everyone! All of our
+                  everything we can to make sure functional medicine coaching
+                  is affordable, and available to everyone! All of our
                   patients are working class, normal people who want to get
                   healthy.
                 </AccordionContent>
@@ -434,7 +434,7 @@ const Index = () => {
               protect your future health.
             </p>
             <p className="text-xl text-foreground/80 mb-10 leading-relaxed">
-              Through evidence-based functional medicine health coaching and
+              Through evidence-based functional medicine coaching and
               practical strategies, we'll help you uncover what's been holding
               you back and create a plan that moves you forward. Your body was
               designed to heal. Sometimes it just needs the right support.

@@ -12,7 +12,7 @@ const FunctionalMedicine = () => {
         <div className="container mx-auto px-4 max-w-4xl">
           <div className="mb-12 text-center">
             <h1 className="font-serif text-4xl md:text-5xl font-bold text-primary mb-6">
-              Functional Medicine Health Coaching
+              Functional medicine coaching
             </h1>
             <p className="text-xl text-foreground/80 font-medium">
               1:1 Coaching Program
@@ -23,7 +23,7 @@ const FunctionalMedicine = () => {
             <p className="text-lg text-foreground/80 leading-relaxed mb-8">
               A comprehensive 1:1 health transformation program designed to
               uncover and address the root causes of your symptoms through a
-              personalized functional medicine health coaching approach.
+              personalized functional medicine coaching approach.
               Together, we'll create a customized roadmap to help restore
               balance, optimize health, and support your body's natural ability
               to heal.
@@ -43,7 +43,7 @@ const FunctionalMedicine = () => {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {[
                 "Comprehensive health history and root-cause assessment",
-                "Functional medicine health coaching nutrition and lifestyle protocols tailored to your unique needs",
+                "Functional medicine coaching nutrition and lifestyle protocols tailored to your unique needs",
                 "Personalized supplement recommendations and ongoing protocol adjustments",
                 "Functional lab testing with in-depth review and interpretation",
                 "Advanced biohacking strategies to enhance energy, resilience, performance, and longevity",
