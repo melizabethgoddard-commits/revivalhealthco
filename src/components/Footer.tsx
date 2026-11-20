@@ -37,7 +37,7 @@ export const Footer = () => {
               Revival Health Collective
             </h3>
             <p className="text-sm text-background/80">
-              Functional medicine health coaching dedicated to uncovering the
+              Functional medicine coaching dedicated to uncovering the
               root cause of your health concerns.
             </p>
           </div>

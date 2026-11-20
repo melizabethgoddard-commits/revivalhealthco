@@ -74,7 +74,7 @@ const GroupCoaching = () => {
                 "Want to age proactively",
                 "Feel overwhelmed by conflicting health information",
                 "Want community and accountability",
-                "Are interested in functional medicine health coaching and biohacking",
+                "Are interested in functional medicine coaching and biohacking",
                 "Want practical strategies they can actually implement",
               ].map((item, i) => (
                 <div
